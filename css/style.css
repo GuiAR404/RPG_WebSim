@@ -1,0 +1,80 @@
+body {
+    font-family: "MedievalSharp", cursive;
+    background-color: #696661;
+    background-image:
+      linear-gradient(0deg, #414141 5%, transparent 7%),
+      linear-gradient(90deg, transparent 0%, #414141 1%, transparent 4%),
+      repeating-radial-gradient(circle at top left, rgba(0,0,0,0.15) 5%, rgba(0,0,0,0.15) 7%, transparent 10%, transparent 13%);
+    background-size: 15vh 7vh;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    padding-left: 2vw;
+    font-size: 1rem;
+
+    
+    background-color: #302016;
+    border:1vmin solid #18100b;
+    border-radius: 2vh;
+    color: bisque;
+}
+
+.text01 {
+    color: bisque;
+    font-size: 2.5rem;
+    height: 10vh;
+    background-color: #18100b;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10vh;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10vh;
+    gap: 1vw;
+}
+
+.btn {
+    font-family: "MedievalSharp", cursive;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: bisque;
+    
+    background-color: #523625;
+    border: 0.8vmin solid #18100b;
+    border-radius: 2vh;
+    
+    padding: 2vw 3vh;
+    cursor: pointer;
+
+    transition: all 0.15s ease-in;
+}
+
+.btn:hover {
+    transition: all 0.15s ease-out;
+    transform: translateY(-1.5vh);
+    font-size: 2rem;
+    box-shadow: 0 2vh 2vh rgba(0, 0, 0, 0.8);
+}
+
+.btn.new-char-sheet:hover {
+    background-color: rgb(0, 212, 0);
+    border-color: rgb(0, 85, 0);
+}
+
+.btn.new-enemy-sheet:hover {
+    background-color: red;
+    border-color: rgb(138, 1, 1);
+}
+
+.btn.battle-scene:hover {
+    background-color: blue;
+    border-color: rgb(0, 0, 100);
+}

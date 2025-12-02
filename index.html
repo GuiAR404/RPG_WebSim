@@ -3,18 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fichas de RPG</title>
+    <title>Home</title>
 
     <!-- Importando o CSS externo -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Importando fonte medieval -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+
+
 </head>
-</
 <body>
-
-    <h1>Bem-vindo!</h1>
-    <button id="btn">Clique aqui</button>
-
+    <header id="header" class="header">
+        <h1>Pagina Inicial</h1>
+    </header>
+    
+    <h1 class="text01">Escolha o que deseja fazer:</h1>
+    <div class="buttons">
+        <button id="BtnNewCharSheet" class="btn new-char-sheet">Personagem</button>
+        <button id="BtnNewEnemySheet" class="btn new-enemy-sheet">Inimigo</button>
+        <button id="BtnBattleScene" class="btn battle-scene">Iniciar um combate!</button>
+    </div>
+    
     <!-- Importando o JavaScript externo -->
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
+
